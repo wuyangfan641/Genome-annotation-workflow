@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If you use this software or the workflow it implements, please cite it as below."
+title: "Genome annotation workflow for multi-omics analysis in TickPathDB"
+type: software
+authors:
+  - family-names: Wu
+    given-names: Yangfan
+    email: wuyf2025wmc@outlook.com
+    affiliation: "School of Clinical Medicine, Wannan Medical University, Wuhu, China"
+contact:
+  - family-names: Wu
+    given-names: Yangfan
+    email: wuyf2025wmc@outlook.com
+    affiliation: "School of Clinical Medicine, Wannan Medical University, Wuhu, China"
+version: 1.0.0
+date-released: "2026-12-02"
+license: MIT
+keywords:
+  - genome annotation
+  - structural annotation
+  - functional annotation
+  - transposable elements
+  - genome masking
+  - multi-omics
+  - Ticks
+  - tick-associated pathogens
+  - TickPathDB
+  - BUSCO
+  - compleasm
+  - EDTA
+  - HiTE
+  - EGAPx
+  - eggNOG-mapper
+  - PANNZER
+  - Swiss-Prot
+  - Trinity
+abstract: >-
+  A modular, command-line workflow for eukaryotic genome annotation in TickPathDB, a
+  multi-omics resource for ticks and tick-associated pathogens. The workflow covers five
+  independent but composable stages: (1) genome quality assessment with BUSCO or
+  compleasm; (2) transposable element annotation and soft-masking with EDTA and HiTE;
+  (3) structural annotation with EGAPx; (4) functional annotation with eggNOG-mapper,
+  PANNZER, and Swiss-Prot BLASTP; and (5) transcriptomic integration with the SRA
+  Toolkit and Trinity. Batch download helpers retrieve genome and protein records from
+  NCBI Datasets by assembly accession, and a helper script attaches the best Swiss-Prot
+  BLASTP hit to each protein FASTA header. Every tool invocation is written out
+  explicitly, and the repository documents the parameters, database releases, and
+  version-recording practices needed to reproduce an annotation run from public data.
+  The code is released under the MIT License.
